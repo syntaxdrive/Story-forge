@@ -1,0 +1,6 @@
+{
+  "name": "StoryForge Studio",
+  "description": "Procedural 3D storytelling, character staging, camera direction, and deterministic timeline studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
